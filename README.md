@@ -1,6 +1,6 @@
 # Sentinell: AI-Driven Credit Risk Engine & Stress Testing Simulator
 
-![Dashboard Preview](06_Reports\PowerBI_Demo.gif)
+![Dashboard Preview](06_Reports/PowerBI_Demo.gif)
 
 ## 📌 Project Overview
 **Goal:** As an MBA student specializing in Finance & Analytics, I identified a critical gap in traditional credit scoring: *High Accuracy often masks Low Recall for Defaults.*
@@ -40,4 +40,4 @@ Using the **LendingClub Loan Dataset** (100k+ records), I built an end-to-end Ri
 4.  Open `Sentinell_Dashboard.pbix` in Power BI and connect to your local database.
 
 ---
-*Created by P. Krishna Chaitanya
+*  Created by P. Krishna Chaitanya
